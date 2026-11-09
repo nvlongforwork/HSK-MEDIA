@@ -122,4 +122,4 @@
 14. Điền một chữ phủ định việc đã làm: 我昨天___买衣服 → 没
 > 没 (méi) phủ định hành động đã xảy ra. "没买" = không mua (chưa/đã không mua). Dùng 没 thay vì 不 khi phủ định quá khứ.
 15. Hoàn thành lời đồng tình shì a: 是___，她买了不少衣服 → 啊
-> 啊 (a) trong 是啊 = ư nhỉ, đúng vậy. Trợ từ cuối câu diễn tả sự đồng tình.
+> 啊 (a) trong 是啊 = đúng vậy, phải rồi. Trợ từ cuối câu diễn tả sự đồng tình.

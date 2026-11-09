@@ -54,7 +54,7 @@
 - B) 不
 - C) 都
 - D) 很 ✓
-> 很 (hěn) = rất, đặt trước tính từ trong câu khẳng định: 很好吃 = rất ngon. Đây là cấu trúc bắt buộc trong câu tính từ vị ngữ.
+> 很 (hěn) = rất, đặt trước tính từ trong câu khẳng định: 很好吃 = rất ngon. Trong câu miêu tả tính chất thông thường, 很 hay đứng trước tính từ; không phải lúc nào cũng mang nghĩa nhấn mạnh “rất”.
 
 9. 你会___中国菜吗？Điền động từ nấu.
 - A) 吃

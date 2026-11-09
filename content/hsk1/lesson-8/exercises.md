@@ -89,7 +89,7 @@
 - B) 元
 - C) 块 ✓
 - D) 口
-> 块 (kuài) = đơn vị tiền trong khẩu ngữ (= đồng). 元 (yuán) dùng trong văn viết. 个 = lượng từ, 口 = lượng từ người.
+> 块 (kuài) = cách nói thông dụng của đơn vị nhân dân tệ. 元 (yuán) dùng trong văn viết. 个 = lượng từ, 口 = lượng từ người.
 
 14. 我明天___去商店。Điền từ buổi chiều.
 - A) 上午
@@ -129,4 +129,4 @@
 14. Điền từ "tiền": 这个杯子多少___ → 钱
 > 钱 (qián) = tiền. 多少钱 = bao nhiêu tiền.
 15. Điền đơn vị tiền kuài: 这个杯子二十八___钱 → 块
-> 块 (kuài) = đồng (đơn vị tiền, khẩu ngữ). Văn viết dùng 元 (yuán).
+> 块 (kuài) = đơn vị nhân dân tệ trong văn nói. Văn viết dùng 元 (yuán).
