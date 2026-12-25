@@ -1,0 +1,804 @@
+{
+  "format": "textbook-v1",
+  "source": "新HSK教程 1 (New HSK Course 1), Lesson 1, pp. 1-4",
+  "level": 1,
+  "lesson": 1,
+  "title": {
+    "zh": "AI小语，你好！",
+    "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+    "en": "Hello, AI Xiaoyu!",
+    "vi": "Chào AI Tiểu Ngữ!"
+  },
+  "objectives": [
+    {
+      "zh": "能听懂并使用礼貌用语打招呼、致谢、告别。",
+      "en": "Understand and use polite expressions for greetings, thanks, and farewells.",
+      "vi": "Nghe hiểu và sử dụng được các câu lịch sự để chào hỏi, cảm ơn và tạm biệt."
+    },
+    {
+      "zh": "了解中文交际礼仪，能听懂并使用第二人称代词敬称“您”。",
+      "en": "Understand Chinese communication etiquette, and understand and use the honorific second-person pronoun “您”.",
+      "vi": "Hiểu phép lịch sự khi giao tiếp bằng tiếng Trung; nghe hiểu và dùng được đại từ ngôi thứ hai kính trọng “您”."
+    }
+  ],
+  "selfCheck": [
+    {
+      "en": "I can greet one person, a person I respect, and a group: 你好 / 您好 / 你们好 / 大家好.",
+      "vi": "Tôi chào được một người, người mình kính trọng và một nhóm người: 你好 / 您好 / 你们好 / 大家好."
+    },
+    {
+      "en": "I can say thank you and answer it: 谢谢 → 不客气.",
+      "vi": "Tôi nói được lời cảm ơn và đáp lại: 谢谢 → 不客气."
+    },
+    {
+      "en": "I can say goodbye and address a teacher correctly: 老师，再见！/ 王老师.",
+      "vi": "Tôi chào tạm biệt và xưng hô với giáo viên đúng cách: 老师，再见！/ 王老师."
+    },
+    {
+      "en": "I can read the 12 new words aloud with the correct tones.",
+      "vi": "Tôi đọc to được 12 từ mới với thanh điệu chính xác."
+    }
+  ],
+  "speakers": {
+    "wangyifei": { "zh": "王一飞", "pinyin": "Wáng Yīfēi", "en": "Wang Yifei (teacher)", "vi": "Vương Nhất Phi (cô giáo)" },
+    "xiaoyu": { "zh": "小语", "pinyin": "Xiǎoyǔ", "en": "Xiaoyu (AI assistant)", "vi": "Tiểu Ngữ (trợ giảng AI)" },
+    "students": { "zh": "学生们", "pinyin": "xuéshēngmen", "en": "Students", "vi": "Các học sinh" }
+  },
+  "texts": [
+    {
+      "id": 1,
+      "audio": "01-1.mp3",
+      "scene": {
+        "zh": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。",
+        "en": "On the first day of school, in the office, Wang Yifei was greeting the AI assistant Xiaoyu.",
+        "vi": "Ngày đầu tiên của năm học, trong văn phòng, Vương Nhất Phi chào trợ giảng AI Tiểu Ngữ."
+      },
+      "lines": [
+        { "speaker": "wangyifei", "zh": "AI小语，你好！", "pinyin": "AI Xiǎoyǔ, nǐ hǎo!", "en": "Hello, AI Xiaoyu!", "vi": "Chào AI Tiểu Ngữ!", "start": 0.35, "end": 2.85 },
+        { "speaker": "xiaoyu", "zh": "王老师，你好！", "pinyin": "Wáng lǎoshī, nǐ hǎo!", "en": "Hello, Ms. Wang!", "vi": "Em chào cô Vương!", "start": 3.85, "end": 6.37 }
+      ],
+      "words": [1],
+      "properNouns": ["王老师"],
+      "wordsAudio": "01-2.mp3",
+      "tasks": [
+        { "en": "Role-play the dialogue.", "vi": "Đọc phân vai đoạn hội thoại." }
+      ]
+    },
+    {
+      "id": 2,
+      "audio": "01-3.mp3",
+      "scene": {
+        "zh": "开学第一天，课堂上，学生们学习打招呼用语。",
+        "en": "On the first day of school, in class, the students were learning greeting expressions.",
+        "vi": "Ngày đầu tiên của năm học, trong lớp, các học sinh học những câu chào hỏi."
+      },
+      "tip": {
+        "zh": "“您”，敬称，对年长者或尊敬的人使用。",
+        "en": "“您” is an honorific pronoun used to address elders or individuals you respect.",
+        "vi": "“您” là cách xưng hô kính trọng, dùng với người lớn tuổi hoặc người mình tôn trọng."
+      },
+      "lines": [
+        { "speaker": "wangyifei", "zh": "大家好！", "pinyin": "Dàjiā hǎo!", "en": "Hello, everyone!", "vi": "Chào mọi người!", "start": 0, "end": 1.2 },
+        { "speaker": "students", "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!", "en": "Hello, teacher!", "vi": "Chúng em chào cô ạ!", "start": 2.05, "end": 4.4 },
+        { "speaker": "xiaoyu", "zh": "你们好！", "pinyin": "Nǐmen hǎo!", "en": "Hello, all!", "vi": "Chào các bạn!", "start": 5.25, "end": 6.5 },
+        { "speaker": "students", "zh": "你好，小语！", "pinyin": "Nǐ hǎo, Xiǎoyǔ!", "en": "Hello, Xiaoyu!", "vi": "Chào Tiểu Ngữ!", "start": 7.2, "end": 9.4 }
+      ],
+      "words": [2, 3, 4, 5, 6, 7, 8],
+      "wordsAudio": "01-4.mp3",
+      "tasks": [
+        { "en": "Role-play the dialogue.", "vi": "Đọc phân vai đoạn hội thoại." },
+        { "en": "Work in pairs or groups and have a dialogue using your real names.", "vi": "Làm việc theo cặp hoặc nhóm, hội thoại bằng tên thật của các bạn." }
+      ]
+    },
+    {
+      "id": 3,
+      "audio": "01-5.mp3",
+      "scene": {
+        "zh": "开学第一天，课堂上，学生们学习致谢语、告别语。",
+        "en": "On the first day of school, in class, the students were learning expressions of gratitude and farewell.",
+        "vi": "Ngày đầu tiên của năm học, trong lớp, các học sinh học những câu cảm ơn và tạm biệt."
+      },
+      "lines": [
+        { "speaker": "students", "zh": "谢谢！", "pinyin": "Xièxie!", "en": "Thank you!", "vi": "Cảm ơn!", "start": 0, "end": 1.1 },
+        { "speaker": "xiaoyu", "zh": "不客气！", "pinyin": "Bú kèqi!", "en": "You're welcome!", "vi": "Không có gì!", "start": 2.0, "end": 3.0 },
+        { "speaker": "wangyifei", "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!", "en": "Goodbye, class!", "vi": "Tạm biệt các em!", "start": 4.1, "end": 5.95 },
+        { "speaker": "students", "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!", "en": "Goodbye, teacher!", "vi": "Chúng em chào tạm biệt cô ạ!", "start": 7.0, "end": 9.3 }
+      ],
+      "words": [9, 10, 11, 12],
+      "wordsAudio": "01-6.mp3",
+      "tasks": [
+        { "en": "Role-play the dialogue.", "vi": "Đọc phân vai đoạn hội thoại." },
+        { "en": "Work in pairs and have a dialogue using each other's names.", "vi": "Làm việc theo cặp, hội thoại bằng tên của nhau." }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "n": 1, "zh": "你好", "pinyin": "nǐ hǎo", "pos": "",
+      "en": "hello", "vi": "xin chào",
+      "audio": { "file": "01-2.mp3", "start": 0, "end": 1.2 },
+      "example": { "zh": "你好，小语！", "pinyin": "Nǐ hǎo, Xiǎoyǔ!", "en": "Hello, Xiaoyu!", "vi": "Chào Tiểu Ngữ!" }
+    },
+    {
+      "n": 2, "zh": "大家", "pinyin": "dàjiā", "pos": "pron.",
+      "en": "everybody", "vi": "mọi người",
+      "audio": { "file": "01-4.mp3", "start": 0, "end": 1.0 },
+      "example": { "zh": "大家好！", "pinyin": "Dàjiā hǎo!", "en": "Hello, everyone!", "vi": "Chào mọi người!" }
+    },
+    {
+      "n": 3, "zh": "好", "pinyin": "hǎo", "pos": "adj.",
+      "en": "good; fine", "vi": "tốt; khỏe; hay",
+      "audio": { "file": "01-4.mp3", "start": 2.6, "end": 3.6 },
+      "example": { "zh": "老师好！", "pinyin": "Lǎoshī hǎo!", "en": "Hello, teacher!", "vi": "Em chào thầy/cô!" }
+    },
+    {
+      "n": 4, "zh": "学生", "pinyin": "xuéshēng", "pos": "n.",
+      "en": "student", "vi": "học sinh; sinh viên",
+      "audio": { "file": "01-4.mp3", "start": 4.95, "end": 6.0 },
+      "example": { "zh": "学生们好！", "pinyin": "Xuéshēngmen hǎo!", "en": "Hello, students!", "vi": "Chào các em học sinh!" }
+    },
+    {
+      "n": 5, "zh": "们", "pinyin": "men", "pos": "suf.",
+      "en": "used after a personal pronoun or a noun to show plural number", "vi": "hậu tố chỉ số nhiều, đặt sau đại từ hoặc danh từ chỉ người (giống “các”)",
+      "audio": { "file": "01-4.mp3", "start": 8.1, "end": 8.7 },
+      "example": { "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!", "en": "Goodbye, class!", "vi": "Tạm biệt các em!" }
+    },
+    {
+      "n": 6, "zh": "老师", "pinyin": "lǎoshī", "pos": "n.",
+      "en": "teacher", "vi": "giáo viên; thầy giáo, cô giáo",
+      "audio": { "file": "01-4.mp3", "start": 10.65, "end": 11.7 },
+      "example": { "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!", "en": "Hello, teacher!", "vi": "Em chào cô ạ!" }
+    },
+    {
+      "n": 7, "zh": "您", "pinyin": "nín", "pos": "pron.",
+      "en": "you (polite)", "vi": "ông, bà, thầy, cô… (“bạn” kính trọng)",
+      "audio": { "file": "01-4.mp3", "start": 13.5, "end": 14.35 },
+      "example": { "zh": "您好！", "pinyin": "Nín hǎo!", "en": "Hello! (polite)", "vi": "Cháu chào ông/bà ạ! (kính trọng)" }
+    },
+    {
+      "n": 8, "zh": "你们", "pinyin": "nǐmen", "pos": "pron.",
+      "en": "(plural) you", "vi": "các bạn; các anh chị (ngôi thứ hai số nhiều)",
+      "audio": { "file": "01-4.mp3", "start": 16.15, "end": 17.0 },
+      "example": { "zh": "你们好！", "pinyin": "Nǐmen hǎo!", "en": "Hello, all!", "vi": "Chào các bạn!" }
+    },
+    {
+      "n": 9, "zh": "谢谢", "pinyin": "xièxie", "pos": "v.",
+      "en": "thank you", "vi": "cảm ơn",
+      "audio": { "file": "01-6.mp3", "start": 0, "end": 1.05 },
+      "example": { "zh": "谢谢老师！", "pinyin": "Xièxie lǎoshī!", "en": "Thank you, teacher!", "vi": "Em cảm ơn cô ạ!" }
+    },
+    {
+      "n": 10, "zh": "不客气", "pinyin": "bú kèqi", "pos": "",
+      "en": "you're welcome", "vi": "không có gì; đừng khách sáo",
+      "audio": { "file": "01-6.mp3", "start": 3.05, "end": 4.2 },
+      "example": { "zh": "谢谢！——不客气！", "pinyin": "Xièxie! — Bú kèqi!", "en": "Thank you! — You're welcome!", "vi": "Cảm ơn! — Không có gì!" }
+    },
+    {
+      "n": 11, "zh": "同学", "pinyin": "tóngxué", "pos": "n.",
+      "en": "classmate", "vi": "bạn học",
+      "audio": { "file": "01-6.mp3", "start": 6.1, "end": 7.3 },
+      "example": { "zh": "同学们好！", "pinyin": "Tóngxuémen hǎo!", "en": "Hello, class!", "vi": "Chào các em!" }
+    },
+    {
+      "n": 12, "zh": "再见", "pinyin": "zàijiàn", "pos": "v.",
+      "en": "goodbye", "vi": "tạm biệt",
+      "audio": { "file": "01-6.mp3", "start": 9.05, "end": 10.2 },
+      "example": { "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!", "en": "Goodbye, teacher!", "vi": "Chúng em chào tạm biệt cô ạ!" }
+    }
+  ],
+  "properNouns": [
+    {
+      "zh": "王老师", "pinyin": "Wáng lǎoshī", "en": "Ms. Wang", "vi": "cô Vương",
+      "audio": { "file": "01-2.mp3", "start": 3.35, "end": 4.65 }
+    }
+  ],
+  "points": [
+    {
+      "id": "greeting",
+      "title": { "zh": "打招呼：称呼 + 好", "en": "Greeting: person + 好", "vi": "Chào hỏi: người được chào + 好" },
+      "pattern": "称呼 + 好！",
+      "explain": {
+        "en": "To greet someone, put the person you are greeting (a name, a title or a pronoun) before 好. 你好 is the basic greeting, and the reply is usually the same greeting. A name can also come before or after 你好: 小语，你好！ = 你好，小语！",
+        "vi": "Muốn chào ai, đặt người được chào (tên, chức danh hoặc đại từ) trước 好. 你好 là câu chào cơ bản nhất, và người kia thường đáp lại bằng chính câu chào đó. Tên người có thể đứng trước hoặc sau 你好: 小语，你好！ = 你好，小语！"
+      },
+      "examples": [
+        { "zh": "你好！", "pinyin": "Nǐ hǎo!", "en": "Hello! (to one person)", "vi": "Chào bạn! (một người)" },
+        { "zh": "您好！", "pinyin": "Nín hǎo!", "en": "Hello! (polite)", "vi": "Cháu/em chào ông, bà, thầy, cô ạ! (kính trọng)" },
+        { "zh": "你们好！", "pinyin": "Nǐmen hǎo!", "en": "Hello, all!", "vi": "Chào các bạn!" },
+        { "zh": "大家好！", "pinyin": "Dàjiā hǎo!", "en": "Hello, everyone!", "vi": "Chào mọi người!" },
+        { "zh": "老师好！", "pinyin": "Lǎoshī hǎo!", "en": "Hello, teacher!", "vi": "Em chào thầy/cô!" },
+        { "zh": "同学们好！", "pinyin": "Tóngxuémen hǎo!", "en": "Hello, class!", "vi": "Chào các em!" }
+      ],
+      "check": {
+        "type": "choice",
+        "prompt": { "en": "The teacher walks into the classroom and greets everyone. What does she say?", "vi": "Cô giáo bước vào lớp và chào tất cả mọi người. Cô nói gì?" },
+        "options": [{ "zh": "大家好！", "pinyin": "Dàjiā hǎo!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }],
+        "answer": 0,
+        "explain": { "en": "大家 (everybody) + 好 greets the whole group.", "vi": "大家 (mọi người) + 好 dùng để chào cả nhóm." }
+      }
+    },
+    {
+      "id": "nin",
+      "title": { "zh": "你和您", "en": "你 and 您", "vi": "你 và 您" },
+      "pattern": "您 = 你 + 心",
+      "explain": {
+        "en": "您 (nín) is the polite form of 你 (nǐ). Use it for teachers, elders, people you respect, or when you want to be especially polite. With friends and classmates, use 你. Memory tip: 您 is 你 with 心 (heart) underneath — “you”, said from the heart. To greet several people politely, say 大家好 or 老师们好; 您们 is hardly ever used in speech.",
+        "vi": "您 (nín) là cách nói kính trọng của 你 (nǐ). Dùng với thầy cô, người lớn tuổi, người mình tôn trọng hoặc khi muốn đặc biệt lịch sự. Với bạn bè, bạn học thì dùng 你. Mẹo nhớ: 您 là chữ 你 có thêm 心 (trái tim) bên dưới — gọi người khác bằng cả tấm lòng kính trọng. Khi chào lịch sự nhiều người, nói 大家好 hoặc 老师们好; trong khẩu ngữ hầu như không nói 您们."
+      },
+      "examples": [
+        { "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!", "en": "Hello, teacher! (respectful)", "vi": "Em chào cô ạ! (kính trọng)" },
+        { "zh": "你好，小语！", "pinyin": "Nǐ hǎo, Xiǎoyǔ!", "en": "Hello, Xiaoyu! (friendly)", "vi": "Chào Tiểu Ngữ! (thân mật)" }
+      ],
+      "check": {
+        "type": "choice",
+        "prompt": { "en": "You meet your friend's grandmother. How do you greet her?", "vi": "Bạn gặp bà của một người bạn. Bạn chào bà thế nào?" },
+        "options": [{ "zh": "您好！", "pinyin": "Nín hǎo!" }, { "zh": "你好！", "pinyin": "Nǐ hǎo!" }, { "zh": "你们好！", "pinyin": "Nǐmen hǎo!" }],
+        "answer": 0,
+        "explain": { "en": "She is an elder, so use the polite 您.", "vi": "Bà là người lớn tuổi nên dùng 您 để thể hiện sự kính trọng." }
+      }
+    },
+    {
+      "id": "men",
+      "title": { "zh": "们：表示复数", "en": "们: making plurals", "vi": "们: chỉ số nhiều" },
+      "pattern": "你 / 同学 / 学生 / 老师 + 们",
+      "explain": {
+        "en": "们 (men, neutral tone) goes after a personal pronoun or a noun for people to show that there is more than one person — like “các” in Vietnamese. 们 is only used for people.",
+        "vi": "们 (men, thanh nhẹ) đặt sau đại từ nhân xưng hoặc danh từ chỉ người để chỉ số nhiều — giống chữ “các” trong tiếng Việt. 们 chỉ dùng cho người."
+      },
+      "examples": [
+        { "zh": "你 → 你们", "pinyin": "nǐ → nǐmen", "en": "you → you (plural)", "vi": "bạn → các bạn" },
+        { "zh": "同学 → 同学们", "pinyin": "tóngxué → tóngxuémen", "en": "classmate → classmates", "vi": "bạn học → các bạn học / các em" },
+        { "zh": "学生 → 学生们", "pinyin": "xuéshēng → xuéshēngmen", "en": "student → students", "vi": "học sinh → các học sinh" },
+        { "zh": "老师 → 老师们", "pinyin": "lǎoshī → lǎoshīmen", "en": "teacher → teachers", "vi": "giáo viên → các thầy cô" }
+      ],
+      "check": {
+        "type": "choice",
+        "prompt": { "en": "The teacher says goodbye to the whole class: 同学___，再见！", "vi": "Cô giáo chào tạm biệt cả lớp: 同学___，再见！" },
+        "options": [{ "zh": "们", "pinyin": "men" }, { "zh": "好", "pinyin": "hǎo" }, { "zh": "您", "pinyin": "nín" }],
+        "answer": 0,
+        "explain": { "en": "同学们 = classmates (the whole class).", "vi": "同学们 = các bạn học (cả lớp)." }
+      }
+    },
+    {
+      "id": "replies",
+      "title": { "zh": "礼貌用语：怎么回答", "en": "Polite expressions and their replies", "vi": "Câu lịch sự và cách đáp lại" },
+      "pattern": "谢谢！→ 不客气！",
+      "explain": {
+        "en": "Each polite expression has a usual reply. 不客气 literally means “don't be so polite (like a guest)”, so it is the natural answer to 谢谢. 你好 and 再见 are answered with the same words.",
+        "vi": "Mỗi câu lịch sự đều có cách đáp quen thuộc. 不客气 nghĩa đen là “đừng khách sáo”, nên đây là câu đáp tự nhiên cho 谢谢. 你好 và 再见 được đáp lại bằng chính câu đó."
+      },
+      "examples": [
+        { "zh": "你好！—— 你好！", "pinyin": "Nǐ hǎo! — Nǐ hǎo!", "en": "Hello! — Hello!", "vi": "Xin chào! — Xin chào!" },
+        { "zh": "谢谢！—— 不客气！", "pinyin": "Xièxie! — Bú kèqi!", "en": "Thank you! — You're welcome!", "vi": "Cảm ơn! — Không có gì!" },
+        { "zh": "再见！—— 再见！", "pinyin": "Zàijiàn! — Zàijiàn!", "en": "Goodbye! — Goodbye!", "vi": "Tạm biệt! — Tạm biệt!" }
+      ],
+      "check": {
+        "type": "choice",
+        "prompt": { "en": "Your classmate says 谢谢！ to you. How do you reply?", "vi": "Bạn học nói 谢谢！ với bạn. Bạn đáp lại thế nào?" },
+        "options": [{ "zh": "不客气！", "pinyin": "Bú kèqi!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "您好！", "pinyin": "Nín hǎo!" }],
+        "answer": 0,
+        "explain": { "en": "谢谢 is answered with 不客气.", "vi": "Đáp lại 谢谢 bằng 不客气." }
+      }
+    },
+    {
+      "id": "address",
+      "title": { "zh": "称呼老师和同学", "en": "Addressing teachers and classmates", "vi": "Cách xưng hô với thầy cô và bạn học" },
+      "pattern": "姓 + 老师：王老师",
+      "explain": {
+        "en": "In Chinese, a title comes after the family name: 王老师 is “Teacher Wang” (Ms. Wang). Students address their teacher as 老师 or family name + 老师, never by the teacher's given name alone. A teacher addresses the class as 同学们.",
+        "vi": "Trong tiếng Trung, chức danh đứng sau họ: 王老师 là “cô Vương” (tiếng Việt thì chức danh đứng trước). Học sinh gọi giáo viên là 老师 hoặc “họ + 老师”, không gọi thẳng tên giáo viên. Giáo viên gọi cả lớp là 同学们."
+      },
+      "examples": [
+        { "zh": "王老师，你好！", "pinyin": "Wáng lǎoshī, nǐ hǎo!", "en": "Hello, Ms. Wang!", "vi": "Em chào cô Vương!" },
+        { "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!", "en": "Goodbye, teacher!", "vi": "Em chào tạm biệt cô ạ!" },
+        { "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!", "en": "Goodbye, class!", "vi": "Tạm biệt các em!" }
+      ],
+      "check": {
+        "type": "choice",
+        "prompt": { "en": "Your teacher's family name is 王 (Wáng). How do you greet her?", "vi": "Cô giáo của bạn họ 王 (Wáng). Bạn chào cô thế nào?" },
+        "options": [{ "zh": "王老师，您好！", "pinyin": "Wáng lǎoshī, nín hǎo!" }, { "zh": "老师王，您好！", "pinyin": "Lǎoshī Wáng, nín hǎo!" }, { "zh": "王，你好！", "pinyin": "Wáng, nǐ hǎo!" }],
+        "answer": 0,
+        "explain": { "en": "Family name first, then the title: 王老师.", "vi": "Họ đứng trước, chức danh đứng sau: 王老师." }
+      }
+    }
+  ],
+  "pronunciation": {
+    "intro": {
+      "en": "Pinyin (汉语拼音) is the official way to write Chinese sounds with Latin letters. Every syllable has three parts: an initial (the consonant at the start), a final (the vowel part) and a tone. One character is one syllable.",
+      "vi": "Pinyin (汉语拼音) là cách ghi âm tiếng Trung chính thức bằng chữ cái Latinh. Mỗi âm tiết gồm ba phần: thanh mẫu (phụ âm đầu), vận mẫu (phần vần) và thanh điệu. Mỗi chữ Hán là một âm tiết."
+    },
+    "syllables": [
+      { "zh": "你", "pinyin": "nǐ", "initial": "n", "final": "i", "tone": 3 },
+      { "zh": "好", "pinyin": "hǎo", "initial": "h", "final": "ao", "tone": 3 },
+      { "zh": "大", "pinyin": "dà", "initial": "d", "final": "a", "tone": 4 },
+      { "zh": "家", "pinyin": "jiā", "initial": "j", "final": "ia", "tone": 1 },
+      { "zh": "学", "pinyin": "xué", "initial": "x", "final": "üe (ue)", "tone": 2 },
+      { "zh": "师", "pinyin": "shī", "initial": "sh", "final": "i", "tone": 1 },
+      { "zh": "您", "pinyin": "nín", "initial": "n", "final": "in", "tone": 2 },
+      { "zh": "谢", "pinyin": "xiè", "initial": "x", "final": "ie", "tone": 4 },
+      { "zh": "同", "pinyin": "tóng", "initial": "t", "final": "ong", "tone": 2 },
+      { "zh": "见", "pinyin": "jiàn", "initial": "j", "final": "ian", "tone": 4 }
+    ],
+    "tones": [
+      { "tone": 1, "mark": "ā", "zh": "妈", "pinyin": "mā", "en": "mother", "vi": "mẹ", "contour": "55", "describe": { "en": "high and level", "vi": "cao và ngang — gần giống thanh ngang nhưng cao hơn" } },
+      { "tone": 2, "mark": "á", "zh": "麻", "pinyin": "má", "en": "flax", "vi": "cây gai", "contour": "35", "describe": { "en": "rising", "vi": "đi lên — gần giống thanh sắc" } },
+      { "tone": 3, "mark": "ǎ", "zh": "马", "pinyin": "mǎ", "en": "horse", "vi": "con ngựa", "contour": "214", "describe": { "en": "dips low, then rises", "vi": "xuống thấp rồi lên — gần giống thanh hỏi" } },
+      { "tone": 4, "mark": "à", "zh": "骂", "pinyin": "mà", "en": "to scold", "vi": "mắng", "contour": "51", "describe": { "en": "falls sharply from high to low", "vi": "rơi mạnh từ cao xuống thấp, dứt khoát" } }
+    ],
+    "rules": [
+      {
+        "id": "neutral",
+        "title": { "zh": "轻声", "en": "The neutral tone", "vi": "Thanh nhẹ" },
+        "explain": {
+          "en": "Some syllables are said lightly and briefly, without their full tone. They have no tone mark.",
+          "vi": "Một số âm tiết được đọc nhẹ và ngắn, không mang thanh điệu đầy đủ. Những âm tiết này không có dấu thanh."
+        },
+        "examples": [
+          { "zh": "谢谢", "pinyin": "xièxie" },
+          { "zh": "你们", "pinyin": "nǐmen" },
+          { "zh": "不客气", "pinyin": "bú kèqi" },
+          { "zh": "同学们", "pinyin": "tóngxuémen" }
+        ]
+      },
+      {
+        "id": "third",
+        "title": { "zh": "三声变调", "en": "Two third tones in a row", "vi": "Biến điệu của hai thanh 3 đi liền nhau" },
+        "explain": {
+          "en": "When two third tones come together, the first one is said as a second (rising) tone. The pinyin is still written with the original marks.",
+          "vi": "Khi hai thanh 3 đi liền nhau, thanh 3 đầu tiên được đọc thành thanh 2 (đi lên). Pinyin vẫn viết dấu thanh gốc."
+        },
+        "examples": [
+          { "zh": "你好", "pinyin": "nǐ hǎo", "say": "ní hǎo" },
+          { "zh": "小语", "pinyin": "Xiǎoyǔ", "say": "Xiáoyǔ" }
+        ]
+      },
+      {
+        "id": "bu",
+        "title": { "zh": "“不”的变调", "en": "The tone change of 不", "vi": "Biến điệu của 不" },
+        "explain": {
+          "en": "不 is normally bù (4th tone). Before another 4th tone it changes to bú (2nd tone). In 不客气, 客 is kè (4th tone), so we say and write bú kèqi.",
+          "vi": "不 bình thường đọc là bù (thanh 4). Khi đứng trước một thanh 4 khác, nó đổi thành bú (thanh 2). Trong 不客气, 客 đọc là kè (thanh 4), nên ta đọc và viết là bú kèqi."
+        },
+        "examples": [
+          { "zh": "不客气", "pinyin": "bú kèqi" }
+        ]
+      }
+    ],
+    "twister": {
+      "audio": "01-7.mp3",
+      "lines": [
+        { "zh": "妈种麻，我放马。", "pinyin": "Mā zhòng má, wǒ fàng mǎ.", "en": "Mom plants flax. I tend the horse.", "vi": "Mẹ trồng gai, tôi chăn ngựa.", "start": 0, "end": 3.15 },
+        { "zh": "马吃麻，妈骂马。", "pinyin": "Mǎ chī má, mā mà mǎ.", "en": "The horse eats the flax. Mom scolds the horse.", "vi": "Ngựa ăn gai, mẹ mắng ngựa.", "start": 3.9, "end": 7.15 }
+      ]
+    },
+    "drill": [
+      {
+        "type": "choice",
+        "audio": { "word": "您" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "nín" }, { "text": "nǐn" }, { "text": "nìn" }],
+        "answer": 0,
+        "explain": { "en": "您 is nín, 2nd (rising) tone.", "vi": "您 đọc là nín, thanh 2 (đi lên)." }
+      },
+      {
+        "type": "choice",
+        "audio": { "word": "老师" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "lǎoshī" }, { "text": "láoshī" }, { "text": "lǎoshì" }],
+        "answer": 0,
+        "explain": { "en": "老 is 3rd tone, 师 is 1st tone.", "vi": "老 thanh 3, 师 thanh 1." }
+      },
+      {
+        "type": "choice",
+        "audio": { "word": "大家" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "dàjiā" }, { "text": "dājiā" }, { "text": "dàjià" }],
+        "answer": 0,
+        "explain": { "en": "大 falls (4th tone), 家 is high and level (1st tone).", "vi": "大 thanh 4 (đi xuống), 家 thanh 1 (cao, ngang)." }
+      },
+      {
+        "type": "choice",
+        "audio": { "word": "同学" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "tóngxué" }, { "text": "tōngxué" }, { "text": "tóngxuě" }],
+        "answer": 0,
+        "explain": { "en": "Both syllables rise: tóng (2nd) + xué (2nd).", "vi": "Cả hai âm tiết đều đi lên: tóng (thanh 2) + xué (thanh 2)." }
+      },
+      {
+        "type": "choice",
+        "audio": { "word": "谢谢" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "xièxie" }, { "text": "xiéxie" }, { "text": "xièxiè" }],
+        "answer": 0,
+        "explain": { "en": "The second 谢 is a neutral tone: light and short, no tone mark.", "vi": "Chữ 谢 thứ hai đọc thanh nhẹ: nhẹ và ngắn, không có dấu thanh." }
+      },
+      {
+        "type": "choice",
+        "audio": { "word": "再见" },
+        "prompt": { "en": "Listen. Which pinyin is correct?", "vi": "Nghe. Pinyin nào đúng?" },
+        "options": [{ "text": "zàijiàn" }, { "text": "zāijiàn" }, { "text": "zàijiǎn" }],
+        "answer": 0,
+        "explain": { "en": "Two falling tones: zài (4th) + jiàn (4th).", "vi": "Hai thanh đi xuống: zài (thanh 4) + jiàn (thanh 4)." }
+      }
+    ]
+  },
+  "hanzi": [
+    { "char": "你", "pinyin": "nǐ", "strokes": 7, "en": "you", "vi": "bạn, anh, chị (ngôi thứ hai)", "words": ["你好", "你们"], "note": { "en": "亻 (person) on the left.", "vi": "Bộ 亻 (người) ở bên trái." } },
+    { "char": "好", "pinyin": "hǎo", "strokes": 6, "en": "good; fine", "vi": "tốt; khỏe", "words": ["你好", "大家好"], "note": { "en": "女 (woman) + 子 (child).", "vi": "女 (nữ) + 子 (con)." } },
+    { "char": "大", "pinyin": "dà", "strokes": 3, "en": "big", "vi": "to, lớn", "words": ["大家"], "note": { "en": "A person stretching out both arms.", "vi": "Hình người dang rộng hai tay." } },
+    { "char": "家", "pinyin": "jiā", "strokes": 10, "en": "home; family", "vi": "nhà; gia đình", "words": ["大家"], "note": { "en": "宀 (roof) on top.", "vi": "Bộ 宀 (mái nhà) ở trên." } },
+    { "char": "学", "pinyin": "xué", "strokes": 8, "en": "to study", "vi": "học", "words": ["学生", "同学"], "note": { "en": "子 (child) at the bottom.", "vi": "Bộ 子 (con) ở dưới." } },
+    { "char": "生", "pinyin": "shēng", "strokes": 5, "en": "to be born; student (in 学生)", "vi": "sinh ra; sinh (trong 学生)", "words": ["学生"] },
+    { "char": "们", "pinyin": "men", "strokes": 5, "en": "plural suffix for people", "vi": "hậu tố số nhiều chỉ người", "words": ["你们", "同学们"], "note": { "en": "亻 (person) + 门 (door): many people.", "vi": "亻 (người) + 门 (cửa): nhiều người." } },
+    { "char": "老", "pinyin": "lǎo", "strokes": 6, "en": "old", "vi": "già; lão", "words": ["老师"] },
+    { "char": "师", "pinyin": "shī", "strokes": 6, "en": "teacher; master", "vi": "thầy, sư", "words": ["老师"] },
+    { "char": "您", "pinyin": "nín", "strokes": 11, "en": "you (polite)", "vi": "ngài, ông, bà, thầy, cô", "words": ["您好"], "note": { "en": "你 + 心 (heart): “you”, from the heart.", "vi": "你 + 心 (trái tim): gọi người khác bằng cả tấm lòng." } },
+    { "char": "谢", "pinyin": "xiè", "strokes": 12, "en": "to thank", "vi": "cảm ơn", "words": ["谢谢"], "note": { "en": "讠 (speech) on the left: thanks are spoken.", "vi": "Bộ 讠 (lời nói) ở bên trái: cảm ơn bằng lời." } },
+    { "char": "不", "pinyin": "bù", "strokes": 4, "en": "not; no", "vi": "không", "words": ["不客气"] },
+    { "char": "客", "pinyin": "kè", "strokes": 9, "en": "guest", "vi": "khách", "words": ["不客气"], "note": { "en": "宀 (roof): a guest under your roof.", "vi": "Bộ 宀 (mái nhà): khách ở dưới mái nhà mình." } },
+    { "char": "气", "pinyin": "qì", "strokes": 4, "en": "air; manner", "vi": "khí; thái độ", "words": ["不客气"] },
+    { "char": "同", "pinyin": "tóng", "strokes": 6, "en": "same; together", "vi": "cùng, đồng", "words": ["同学"] },
+    { "char": "再", "pinyin": "zài", "strokes": 6, "en": "again", "vi": "lại, nữa", "words": ["再见"] },
+    { "char": "见", "pinyin": "jiàn", "strokes": 4, "en": "to see; to meet", "vi": "thấy, gặp", "words": ["再见"], "note": { "en": "再见 = “see you again”.", "vi": "再见 = “gặp lại”." } }
+  ],
+  "practice": [
+    {
+      "id": "listening",
+      "title": { "zh": "听力", "en": "Listening", "vi": "Nghe hiểu" },
+      "intro": { "en": "Listen to the recording from the textbook, then answer. Replay as often as you need.", "vi": "Nghe đoạn ghi âm trong sách rồi trả lời. Có thể nghe lại bao nhiêu lần tùy thích." },
+      "items": [
+        {
+          "type": "choice",
+          "audio": { "file": "01-1.mp3", "start": 0.35, "end": 2.85 },
+          "prompt": { "en": "Who is Wang Yifei greeting?", "vi": "Vương Nhất Phi đang chào ai?" },
+          "options": [{ "zh": "AI小语", "pinyin": "AI Xiǎoyǔ" }, { "zh": "王老师", "pinyin": "Wáng lǎoshī" }, { "zh": "同学们", "pinyin": "tóngxuémen" }],
+          "answer": 0,
+          "explain": { "en": "She says 「AI小语，你好！」: the name of the person + 你好.", "vi": "Cô ấy nói 「AI小语，你好！」: tên người được chào + 你好." }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-1.mp3", "start": 3.85, "end": 6.37 },
+          "prompt": { "en": "Xiaoyu answers. Who is she talking to?", "vi": "Tiểu Ngữ đáp lại. Cô ấy đang nói với ai?" },
+          "options": [{ "zh": "王老师", "pinyin": "Wáng lǎoshī" }, { "zh": "大家", "pinyin": "dàjiā" }, { "zh": "学生们", "pinyin": "xuéshēngmen" }],
+          "answer": 0,
+          "explain": { "en": "「王老师，你好！」 — Hello, Ms. Wang!", "vi": "「王老师，你好！」 — Em chào cô Vương!" }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-3.mp3", "start": 2.05, "end": 4.4 },
+          "prompt": { "en": "What do the students say to the teacher?", "vi": "Các học sinh nói gì với cô giáo?" },
+          "options": [{ "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!" }, { "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!" }, { "zh": "谢谢老师！", "pinyin": "Xièxie lǎoshī!" }],
+          "answer": 0,
+          "explain": { "en": "They use 您 (nín) to show respect to the teacher.", "vi": "Các em dùng 您 (nín) để thể hiện sự kính trọng với cô giáo." }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-3.mp3", "start": 5.25, "end": 6.5 },
+          "prompt": { "en": "How many people is Xiaoyu greeting?", "vi": "Tiểu Ngữ đang chào bao nhiêu người?" },
+          "options": [{ "en": "More than one person", "vi": "Nhiều người" }, { "en": "One person", "vi": "Một người" }],
+          "answer": 0,
+          "explain": { "en": "She says 「你们好！」. 你们 is plural “you”.", "vi": "Cô ấy nói 「你们好！」. 你们 là “các bạn” (số nhiều)." }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-5.mp3", "start": 2.0, "end": 3.0 },
+          "prompt": { "en": "Xiaoyu says this. What did she hear just before?", "vi": "Tiểu Ngữ nói câu này. Ngay trước đó cô ấy đã nghe câu gì?" },
+          "options": [{ "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }, { "zh": "你好！", "pinyin": "Nǐ hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "不客气 (you're welcome) answers 谢谢 (thank you).", "vi": "不客气 (không có gì) là câu đáp cho 谢谢 (cảm ơn)." }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-5.mp3", "start": 4.1, "end": 5.95 },
+          "prompt": { "en": "Who is speaking, and to whom?", "vi": "Ai đang nói, và nói với ai?" },
+          "options": [{ "en": "The teacher, to the students", "vi": "Cô giáo nói với học sinh" }, { "en": "The students, to the teacher", "vi": "Học sinh nói với cô giáo" }, { "en": "A student, to Xiaoyu", "vi": "Một học sinh nói với Tiểu Ngữ" }],
+          "answer": 0,
+          "explain": { "en": "「同学们，再见！」: the teacher says goodbye to the class (同学们).", "vi": "「同学们，再见！」: cô giáo chào tạm biệt cả lớp (同学们)." }
+        },
+        {
+          "type": "choice",
+          "audio": { "file": "01-5.mp3", "start": 7.0, "end": 9.3 },
+          "prompt": { "en": "What does this sentence mean?", "vi": "Câu này có nghĩa là gì?" },
+          "options": [{ "en": "Goodbye, teacher!", "vi": "Chúng em chào tạm biệt cô ạ!" }, { "en": "Hello, teacher!", "vi": "Chúng em chào cô ạ!" }, { "en": "Thank you, teacher!", "vi": "Chúng em cảm ơn cô ạ!" }],
+          "answer": 0,
+          "explain": { "en": "「老师，再见！」 — 再见 means goodbye.", "vi": "「老师，再见！」 — 再见 nghĩa là tạm biệt." }
+        },
+        {
+          "type": "choice",
+          "audio": { "word": "大家" },
+          "prompt": { "en": "Which word do you hear?", "vi": "Bạn nghe thấy từ nào?" },
+          "options": [{ "zh": "大家", "pinyin": "dàjiā" }, { "zh": "老师", "pinyin": "lǎoshī" }, { "zh": "同学", "pinyin": "tóngxué" }],
+          "answer": 0,
+          "explain": { "en": "大家 dàjiā — everybody.", "vi": "大家 dàjiā — mọi người." }
+        },
+        {
+          "type": "choice",
+          "audio": { "word": "不客气" },
+          "prompt": { "en": "Which word do you hear?", "vi": "Bạn nghe thấy từ nào?" },
+          "options": [{ "zh": "不客气", "pinyin": "bú kèqi" }, { "zh": "谢谢", "pinyin": "xièxie" }, { "zh": "再见", "pinyin": "zàijiàn" }],
+          "answer": 0,
+          "explain": { "en": "不客气 bú kèqi — you're welcome.", "vi": "不客气 bú kèqi — không có gì." }
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "title": { "zh": "词语", "en": "Words", "vi": "Từ vựng" },
+      "intro": { "en": "Match each word with its meaning. Tap a word, then tap its meaning.", "vi": "Nối mỗi từ với nghĩa của nó. Chạm vào một từ, rồi chạm vào nghĩa tương ứng." },
+      "items": [
+        {
+          "type": "match",
+          "pairs": [
+            { "zh": "你好", "pinyin": "nǐ hǎo", "meaning": { "en": "hello", "vi": "xin chào" } },
+            { "zh": "大家", "pinyin": "dàjiā", "meaning": { "en": "everybody", "vi": "mọi người" } },
+            { "zh": "好", "pinyin": "hǎo", "meaning": { "en": "good; fine", "vi": "tốt; khỏe" } },
+            { "zh": "学生", "pinyin": "xuéshēng", "meaning": { "en": "student", "vi": "học sinh" } },
+            { "zh": "老师", "pinyin": "lǎoshī", "meaning": { "en": "teacher", "vi": "giáo viên" } },
+            { "zh": "您", "pinyin": "nín", "meaning": { "en": "you (polite)", "vi": "“bạn” kính trọng (ông, bà, thầy, cô…)" } }
+          ]
+        },
+        {
+          "type": "match",
+          "pairs": [
+            { "zh": "你们", "pinyin": "nǐmen", "meaning": { "en": "you (plural)", "vi": "các bạn" } },
+            { "zh": "谢谢", "pinyin": "xièxie", "meaning": { "en": "thank you", "vi": "cảm ơn" } },
+            { "zh": "不客气", "pinyin": "bú kèqi", "meaning": { "en": "you're welcome", "vi": "không có gì" } },
+            { "zh": "同学", "pinyin": "tóngxué", "meaning": { "en": "classmate", "vi": "bạn học" } },
+            { "zh": "再见", "pinyin": "zàijiàn", "meaning": { "en": "goodbye", "vi": "tạm biệt" } },
+            { "zh": "们", "pinyin": "men", "meaning": { "en": "plural suffix for people", "vi": "hậu tố số nhiều chỉ người" } }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pinyin",
+      "title": { "zh": "拼音和声调", "en": "Pinyin and tones", "vi": "Pinyin và thanh điệu" },
+      "intro": { "en": "Listen to each word from the textbook and choose the correct pinyin.", "vi": "Nghe từng từ trong sách và chọn pinyin đúng." },
+      "items": [
+        {
+          "type": "choice", "audio": { "word": "老师" },
+          "prompt": { "en": "老师", "vi": "老师" },
+          "options": [{ "text": "lǎoshī" }, { "text": "láoshī" }, { "text": "lǎoshi" }],
+          "answer": 0,
+          "explain": { "en": "老 lǎo (3rd tone) + 师 shī (1st tone).", "vi": "老 lǎo (thanh 3) + 师 shī (thanh 1)." }
+        },
+        {
+          "type": "choice", "audio": { "word": "您" },
+          "prompt": { "en": "您", "vi": "您" },
+          "options": [{ "text": "nín" }, { "text": "nǐn" }, { "text": "nīn" }],
+          "answer": 0,
+          "explain": { "en": "您 is nín, a rising 2nd tone.", "vi": "您 đọc là nín, thanh 2 đi lên." }
+        },
+        {
+          "type": "choice", "audio": { "word": "谢谢" },
+          "prompt": { "en": "谢谢", "vi": "谢谢" },
+          "options": [{ "text": "xièxie" }, { "text": "xiéxie" }, { "text": "xièxiè" }],
+          "answer": 0,
+          "explain": { "en": "The second 谢 is a neutral tone.", "vi": "Chữ 谢 thứ hai đọc thanh nhẹ." }
+        },
+        {
+          "type": "choice", "audio": { "word": "再见" },
+          "prompt": { "en": "再见", "vi": "再见" },
+          "options": [{ "text": "zàijiàn" }, { "text": "zāijiàn" }, { "text": "zàijiān" }],
+          "answer": 0,
+          "explain": { "en": "Two 4th tones: zài + jiàn.", "vi": "Hai thanh 4: zài + jiàn." }
+        },
+        {
+          "type": "choice", "audio": { "word": "不客气" },
+          "prompt": { "en": "不客气", "vi": "不客气" },
+          "options": [{ "text": "bú kèqi" }, { "text": "bù kèqi" }, { "text": "bǔ kèqì" }],
+          "answer": 0,
+          "explain": { "en": "不 becomes bú before the 4th tone kè; 气 is neutral.", "vi": "不 đổi thành bú vì đứng trước thanh 4 kè; 气 đọc thanh nhẹ." }
+        },
+        {
+          "type": "choice", "audio": { "word": "学生" },
+          "prompt": { "en": "学生", "vi": "学生" },
+          "options": [{ "text": "xuéshēng" }, { "text": "xuěshēng" }, { "text": "xuéshèng" }],
+          "answer": 0,
+          "explain": { "en": "学 xué (2nd tone) + 生 shēng (1st tone).", "vi": "学 xué (thanh 2) + 生 shēng (thanh 1)." }
+        },
+        {
+          "type": "choice", "audio": { "word": "你好" },
+          "prompt": { "en": "In 你好 (nǐ hǎo), how is 你 actually pronounced?", "vi": "Trong 你好 (nǐ hǎo), chữ 你 thực tế được đọc thế nào?" },
+          "options": [{ "en": "With a rising tone, like ní", "vi": "Thanh đi lên, giống ní" }, { "en": "With a dipping tone, nǐ", "vi": "Thanh xuống rồi lên, nǐ" }, { "en": "With a falling tone, like nì", "vi": "Thanh đi xuống, giống nì" }],
+          "answer": 0,
+          "explain": { "en": "Two 3rd tones together: the first becomes a 2nd tone. It is still written nǐ hǎo.", "vi": "Hai thanh 3 đi liền nhau thì thanh đầu đọc thành thanh 2. Pinyin vẫn viết nǐ hǎo." }
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": { "zh": "你、您、你们", "en": "你, 您 and 你们", "vi": "你, 您 và 你们" },
+      "intro": { "en": "Choose the word that fits the situation.", "vi": "Chọn từ phù hợp với tình huống." },
+      "items": [
+        {
+          "type": "choice",
+          "prompt": { "en": "A student greets the teacher politely: ___好，王老师！", "vi": "Học sinh lễ phép chào cô giáo: ___好，王老师！" },
+          "options": [{ "zh": "您", "pinyin": "nín" }, { "zh": "你们", "pinyin": "nǐmen" }, { "zh": "们", "pinyin": "men" }],
+          "answer": 0,
+          "explain": { "en": "Use the polite 您 for a teacher.", "vi": "Dùng 您 lịch sự với giáo viên." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "Xiaoyu greets all the students: ___好！", "vi": "Tiểu Ngữ chào tất cả học sinh: ___好！" },
+          "options": [{ "zh": "你们", "pinyin": "nǐmen" }, { "zh": "您", "pinyin": "nín" }, { "zh": "你", "pinyin": "nǐ" }],
+          "answer": 0,
+          "explain": { "en": "Many people → 你们.", "vi": "Nhiều người → 你们." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "A classmate greets Xiaoyu: ___好，小语！", "vi": "Một bạn học chào Tiểu Ngữ: ___好，小语！" },
+          "options": [{ "zh": "你", "pinyin": "nǐ" }, { "zh": "你们", "pinyin": "nǐmen" }, { "zh": "们", "pinyin": "men" }],
+          "answer": 0,
+          "explain": { "en": "One person, friendly → 你.", "vi": "Một người, thân mật → 你." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "The teacher says goodbye to the class: 同学___，再见！", "vi": "Cô giáo chào tạm biệt cả lớp: 同学___，再见！" },
+          "options": [{ "zh": "们", "pinyin": "men" }, { "zh": "你", "pinyin": "nǐ" }, { "zh": "好", "pinyin": "hǎo" }],
+          "answer": 0,
+          "explain": { "en": "同学 + 们 = the whole class.", "vi": "同学 + 们 = cả lớp." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "What does 大家好！ mean?", "vi": "大家好！ có nghĩa là gì?" },
+          "options": [{ "en": "Hello, everyone!", "vi": "Chào mọi người!" }, { "en": "Hello, teacher!", "vi": "Em chào cô!" }, { "en": "Goodbye, everyone!", "vi": "Tạm biệt mọi người!" }],
+          "answer": 0,
+          "explain": { "en": "大家 = everybody.", "vi": "大家 = mọi người." }
+        }
+      ]
+    },
+    {
+      "id": "situations",
+      "title": { "zh": "交际", "en": "What do you say?", "vi": "Bạn sẽ nói gì?" },
+      "intro": { "en": "Choose what you would say in each situation.", "vi": "Chọn câu bạn sẽ nói trong từng tình huống." },
+      "items": [
+        {
+          "type": "choice",
+          "prompt": { "en": "You walk into class and see your teacher.", "vi": "Bạn bước vào lớp và gặp cô giáo." },
+          "options": [{ "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "不客气！", "pinyin": "Bú kèqi!" }],
+          "answer": 0,
+          "explain": { "en": "Greet the teacher politely with 您好.", "vi": "Chào cô giáo lễ phép bằng 您好." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "A classmate lends you a pen.", "vi": "Một bạn học cho bạn mượn bút." },
+          "options": [{ "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }, { "zh": "你好！", "pinyin": "Nǐ hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "Say thank you: 谢谢.", "vi": "Nói cảm ơn: 谢谢." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "Your teacher says 谢谢 to you.", "vi": "Cô giáo nói 谢谢 với bạn." },
+          "options": [{ "zh": "不客气！", "pinyin": "Bú kèqi!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "你们好！", "pinyin": "Nǐmen hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "The reply to 谢谢 is 不客气.", "vi": "Câu đáp cho 谢谢 là 不客气." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "Class is over and you say goodbye to your teacher.", "vi": "Tan học, bạn chào tạm biệt cô giáo." },
+          "options": [{ "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!" }, { "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!" }, { "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!" }],
+          "answer": 0,
+          "explain": { "en": "老师 + 再见. 同学们，再见 is what the teacher says to you.", "vi": "老师 + 再见. Còn 同学们，再见 là câu cô giáo nói với các bạn." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "You are the teacher. You walk in and greet the whole class.", "vi": "Bạn là giáo viên. Bạn bước vào lớp và chào cả lớp." },
+          "options": [{ "zh": "大家好！", "pinyin": "Dàjiā hǎo!" }, { "zh": "老师好！", "pinyin": "Lǎoshī hǎo!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }],
+          "answer": 0,
+          "explain": { "en": "大家好 greets everyone. 老师好 is what students say to the teacher.", "vi": "大家好 dùng để chào mọi người. 老师好 là câu học sinh chào giáo viên." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "Your teacher says 「同学们好！」. How do you answer?", "vi": "Cô giáo nói 「同学们好！」. Bạn đáp lại thế nào?" },
+          "options": [{ "zh": "老师好！", "pinyin": "Lǎoshī hǎo!" }, { "zh": "同学们好！", "pinyin": "Tóngxuémen hǎo!" }, { "zh": "不客气！", "pinyin": "Bú kèqi!" }],
+          "answer": 0,
+          "explain": { "en": "Greet back with the person you are talking to: 老师 + 好.", "vi": "Chào lại người đang nói với mình: 老师 + 好." }
+        },
+        {
+          "type": "choice",
+          "prompt": { "en": "You meet your friend's grandfather for the first time.", "vi": "Bạn gặp ông của một người bạn lần đầu tiên." },
+          "options": [{ "zh": "您好！", "pinyin": "Nín hǎo!" }, { "zh": "你们好！", "pinyin": "Nǐmen hǎo!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }],
+          "answer": 0,
+          "explain": { "en": "He is an elder: use 您好.", "vi": "Ông là người lớn tuổi: dùng 您好." }
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": { "zh": "组句", "en": "Build the sentence", "vi": "Sắp xếp câu" },
+      "intro": { "en": "Tap the words in the correct order to make the sentence.", "vi": "Chạm vào các từ theo đúng thứ tự để tạo thành câu." },
+      "items": [
+        {
+          "type": "order",
+          "prompt": { "en": "Hello, teacher! (polite)", "vi": "Em chào cô ạ! (lễ phép)" },
+          "tokens": ["老师", "您", "好"],
+          "answers": ["老师，您好！"],
+          "pinyin": "Lǎoshī, nín hǎo!"
+        },
+        {
+          "type": "order",
+          "prompt": { "en": "Goodbye, class!", "vi": "Tạm biệt các em!" },
+          "tokens": ["同学", "们", "再见"],
+          "answers": ["同学们，再见！"],
+          "pinyin": "Tóngxuémen, zàijiàn!"
+        },
+        {
+          "type": "order",
+          "prompt": { "en": "Hello, Ms. Wang!", "vi": "Em chào cô Vương!" },
+          "tokens": ["王", "老师", "你", "好"],
+          "answers": ["王老师，你好！", "你好，王老师！"],
+          "pinyin": "Wáng lǎoshī, nǐ hǎo!"
+        },
+        {
+          "type": "order",
+          "prompt": { "en": "You're welcome!", "vi": "Không có gì!" },
+          "tokens": ["不", "客", "气"],
+          "answers": ["不客气！"],
+          "pinyin": "Bú kèqi!"
+        },
+        {
+          "type": "order",
+          "prompt": { "en": "Hello, everyone!", "vi": "Chào mọi người!" },
+          "tokens": ["大", "家", "好"],
+          "answers": ["大家好！"],
+          "pinyin": "Dàjiā hǎo!"
+        },
+        {
+          "type": "order",
+          "prompt": { "en": "Thank you, teacher!", "vi": "Em cảm ơn cô ạ!" },
+          "tokens": ["谢谢", "老师"],
+          "answers": ["谢谢老师！", "老师，谢谢！"],
+          "pinyin": "Xièxie lǎoshī!"
+        }
+      ]
+    },
+    {
+      "id": "dialogues",
+      "title": { "zh": "完成对话", "en": "Complete the dialogue", "vi": "Hoàn thành hội thoại" },
+      "intro": { "en": "Choose the missing line.", "vi": "Chọn câu còn thiếu." },
+      "items": [
+        {
+          "type": "choice",
+          "context": [{ "speaker": "A", "zh": "谢谢！", "pinyin": "Xièxie!" }, { "speaker": "B", "zh": "___" }],
+          "prompt": { "en": "What does B say?", "vi": "B nói gì?" },
+          "options": [{ "zh": "不客气！", "pinyin": "Bú kèqi!" }, { "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "你好！", "pinyin": "Nǐ hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "谢谢 → 不客气.", "vi": "谢谢 → 不客气." }
+        },
+        {
+          "type": "choice",
+          "context": [{ "speaker": "王老师", "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!" }, { "speaker": "学生们", "zh": "___" }],
+          "prompt": { "en": "What do the students say?", "vi": "Các học sinh nói gì?" },
+          "options": [{ "zh": "老师，再见！", "pinyin": "Lǎoshī, zàijiàn!" }, { "zh": "同学们，再见！", "pinyin": "Tóngxuémen, zàijiàn!" }, { "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "The students answer the teacher: 老师，再见！", "vi": "Học sinh đáp lại cô giáo: 老师，再见！" }
+        },
+        {
+          "type": "choice",
+          "context": [{ "speaker": "王老师", "zh": "大家好！", "pinyin": "Dàjiā hǎo!" }, { "speaker": "学生们", "zh": "___" }],
+          "prompt": { "en": "What do the students say?", "vi": "Các học sinh nói gì?" },
+          "options": [{ "zh": "老师，您好！", "pinyin": "Lǎoshī, nín hǎo!" }, { "zh": "大家好！", "pinyin": "Dàjiā hǎo!" }, { "zh": "不客气！", "pinyin": "Bú kèqi!" }],
+          "answer": 0,
+          "explain": { "en": "Greet the teacher back politely.", "vi": "Lễ phép chào lại cô giáo." }
+        },
+        {
+          "type": "choice",
+          "context": [{ "speaker": "A", "zh": "___" }, { "speaker": "B", "zh": "不客气！", "pinyin": "Bú kèqi!" }],
+          "prompt": { "en": "What did A say?", "vi": "A đã nói gì?" },
+          "options": [{ "zh": "谢谢！", "pinyin": "Xièxie!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }, { "zh": "你们好！", "pinyin": "Nǐmen hǎo!" }],
+          "answer": 0,
+          "explain": { "en": "不客气 is the answer to 谢谢.", "vi": "不客气 là câu đáp cho 谢谢." }
+        },
+        {
+          "type": "choice",
+          "context": [{ "speaker": "学生们", "zh": "你好，小语！", "pinyin": "Nǐ hǎo, Xiǎoyǔ!" }, { "speaker": "小语", "zh": "___" }],
+          "prompt": { "en": "What does Xiaoyu answer to the whole group?", "vi": "Tiểu Ngữ đáp lại cả nhóm thế nào?" },
+          "options": [{ "zh": "你们好！", "pinyin": "Nǐmen hǎo!" }, { "zh": "您好！", "pinyin": "Nín hǎo!" }, { "zh": "再见！", "pinyin": "Zàijiàn!" }],
+          "answer": 0,
+          "explain": { "en": "Many students → 你们好.", "vi": "Nhiều học sinh → 你们好." }
+        }
+      ]
+    }
+  ]
+}
