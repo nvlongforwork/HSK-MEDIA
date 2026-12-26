@@ -45,6 +45,16 @@ Content is fetched by the HSK app via GitHub raw URLs:
 https://raw.githubusercontent.com/nvlongforwork/hsk-media/main/content/hsk1/lesson-1/vocabulary.md
 ```
 
+## HSK 1 vocabulary pictures
+
+`images/hsk1/vocabulary/` holds one picture for each of the 300 New HSK 1 words,
+named `NNN-pinyin.jpg` (e.g. `001-ai.jpg` for 爱, `300-zuo-fan.jpg` for 做饭).
+`index.json` in the same folder lists every word with its hanzi, pinyin and file:
+
+```
+https://raw.githubusercontent.com/nvlongforwork/hsk-media/main/images/hsk1/vocabulary/index.json
+```
+
 ## Adding Media
 
 - **Audio**: Place `.mp3` files in `audio/hsk{level}/lesson-{n}/`
